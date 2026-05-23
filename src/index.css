@@ -1,0 +1,244 @@
+html {
+  overflow-y: scroll !important;
+  height: auto !important;
+}
+
+body {
+  overflow-y: visible !important;
+  height: auto !important;
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+}
+
+.page {
+  display: none;
+  height: auto !important;
+  min-height: auto !important;
+  overflow: visible !important;
+  position: static !important;
+}
+
+.page.active,
+.page[style*="display: block"],
+.page[style*="display:block"] {
+  display: block !important;
+  height: auto !important;
+  overflow: visible !important;
+  position: static !important;
+}
+
+* {
+  max-height: none !important;
+}
+
+section, div, main, article, wrapper {
+  overflow: visible !important;
+  position: static !important;
+  height: auto !important;
+}
+
+nav {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  overflow: visible !important;
+}
+
+/* Premium HVAC Heading Banner Styling */
+.hvac-heading {
+  background: #ffffff !important;
+  padding: 20px !important;
+  border-radius: 20px !important;
+  text-align: center !important;
+  margin-bottom: 30px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15) !important;
+  opacity: 1 !important;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  display: block !important;
+}
+
+.hvac-heading h2 {
+  color: #0c1f3d !important;
+  -webkit-text-fill-color: #0c1f3d !important;
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  opacity: 1 !important;
+  font-weight: 900 !important;
+  font-size: 30px !important;
+  padding: 16px 0 !important;
+  margin: 0 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+.hvac-heading p {
+  color: #8a97a8 !important;
+  font-size: 1.05rem !important;
+  line-height: 1.7 !important;
+  max-width: 700px !important;
+  margin: auto !important;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #0c1f3d;
+  --color-orange-accent: #f47920;
+  --color-orange-accent-hover: #e06512;
+  --color-slate-dark: #0f172a;
+  --color-sky-custom: #2563eb;
+  
+  --font-sans: 'Poppins', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-inter: 'Inter', system-ui, sans-serif;
+}
+
+/* Ensure all headings on a white/light bg have #0c1f3d text color */
+.bg-white h1, .bg-white h2, .bg-white h3, .bg-white h4, .bg-white h5, .bg-white h6,
+.bg-slate-50 h1, .bg-slate-50 h2, .bg-slate-50 h3, .bg-slate-50 h4, .bg-slate-50 h5, .bg-slate-50 h6,
+.commercial-section h2, .industrial-section h2, .faq-section h3, .projects-grid h4, .gallery-grid h4 {
+  color: #0c1f3d !important;
+  -webkit-text-fill-color: #0c1f3d !important;
+  background: none !important;
+  background-clip: unset !important;
+  -webkit-background-clip: unset !important;
+  opacity: 1 !important;
+}
+
+* {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+html, body {
+  height: auto;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.page {
+  display: none;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  position: relative;
+}
+
+.page.active {
+  display: block;
+}
+
+section, div {
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
+  will-change: auto;
+}
+
+/* Smooth visual scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.faq-item, .accordion-item, .faq-card {
+  padding: 0 !important;
+  margin-bottom: 8px !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.faq-question, .accordion-header, .faq-title {
+  padding: 14px 16px !important;
+  min-height: auto !important;
+  height: auto !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  cursor: pointer !important;
+}
+
+.faq-answer, .accordion-body, .faq-content {
+  padding: 0 16px 14px !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+}
+
+.faq-section, .accordion-section {
+  padding: 50px 0 !important;
+}
+
+.projects-grid,
+.gallery-grid,
+.project-cards-container {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 20px !important;
+  padding: 20px !important;
+  margin: 0 !important;
+}
+
+.project-card,
+.gallery-card,
+.project-item {
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08) !important;
+}
+
+.project-card img,
+.gallery-card img {
+  width: 100% !important;
+  height: 220px !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+.project-card-body,
+.gallery-card-body,
+.project-info {
+  padding: 20px !important;
+  background: white !important;
+}
+
+.project-card-body h3,
+.project-card-body h4 {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #0c1f3d !important;
+  margin-bottom: 8px !important;
+}
+
+.project-card-body p {
+  font-size: 13px !important;
+  color: #8a97a8 !important;
+  margin: 0 !important;
+}
+
+.project-card + .project-card,
+.gallery-card + .gallery-card {
+  margin-top: 0 !important;
+}
+
+

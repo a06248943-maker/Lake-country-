@@ -1,0 +1,6 @@
+{
+  "name": "Lake Country Heating & AC",
+  "description": "Premium HVAC commercial and industrial solutions for Kelowna & Lake Country, BC. Professional heating, cooling, and ventilation experts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
